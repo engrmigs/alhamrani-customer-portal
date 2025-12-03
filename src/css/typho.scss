@@ -1,0 +1,100 @@
+@import url('https://fonts.cdnfonts.com/css/helvetica-neue-55');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
+.open-sans {
+  font-family: Open Sans;
+}
+.montserrat {
+  font-family: Montserrat;
+}
+.helvetica {
+  font-family: helvetica;
+}
+body {
+  // @media screen and (min-width: 200px) and (max-width: 400px) {
+  //   font-size: 100%;
+  // }
+  // @media screen and (min-width: 400px) and (max-width: 600px) {
+  //   font-size: 98%;
+  // }
+  // @media screen and (min-width: 600px) and (max-width: 960px) {
+  //   font-size: 96%;
+  // }
+  // @media screen and (min-width: 960px) and (max-width: 1280px) {
+  //   font-size: 98%;
+  // }
+  // @media screen and (min-width: 1280px) and (max-width: 2560px) {
+  //   font-size: 100%;
+  // }
+}
+:root {
+  --50px: 3.125em;
+  --48px: 3em;
+  --45px: 2.813em;
+  --40px: 2.5em;
+  --39px: 2.438em;
+  --38px: 2.375em;
+  --37px: 2.313em;
+  --36px: 2.25em;
+  --32px: 2em;
+  --28px: 1.75em;
+  --25px: 1.563em;
+  --24px: 1.5em;
+  --23px: 1.438em;
+  --22px: 1.375em;
+  --21px: 1.313em;
+  --20px: 1.25em;
+  --19px: 1.188em;
+  --18px: 1.125em;
+  --17px: 1.063em;
+  --16px: 1em;
+  --15px: 0.938em;
+  --14px: 0.875em;
+  --13px: 0.813em;
+  --12px: 0.75em;
+  --11px: 0.688em;
+  --10px: 0.625em;
+  --9px: 0.563em;
+  font-family: helvetica;
+}
+.size-9 { font-size: var(--9px);}
+.size-10 { font-size: var(--10px);}
+.size-11 { font-size: var(--11px);}
+.size-12 { font-size: var(--12px);}
+.size-13 { font-size: var(--13px);}
+.size-14{ font-size: var(--14px);}
+.size-15 { font-size: var(--15px);}
+.size-16 { font-size: var(--16px);}
+.size-17 { font-size: var(--17px);}
+.size-18 { font-size: var(--18px);}
+.size-19 { font-size: var(--19px);}
+.size-20 { font-size: var(--20px);}
+.size-21 { font-size: var(--21px);}
+.size-22 { font-size: var(--22px);}
+.size-23 { font-size: var(--23px);}
+.size-24 { font-size: var(--24px);}
+.size-25 { font-size: var(--25px);}
+.size-28 { font-size: var(--28px);}
+.size-36 { font-size: var(--36px);}
+.size-32 { font-size: var(--32px);}
+.size-37 { font-size: var(--37px);}
+.size-38 { font-size: var(--38px);}
+.size-39 { font-size: var(--39px);}
+.size-40 { font-size: var(--40px);}
+.size-45 { font-size: var(--45px);}
+.size-48 { font-size: var(--48px);}
+.size-50 { font-size: var(--50px);}
+.w-900 { font-weight: 900; }
+.w-800 { font-weight: 800; }
+.w-700 { font-weight: 700; }
+.w-600 { font-weight: 600; }
+.w-500 { font-weight: 500; }
+.w-400 { font-weight: 400; }
+.w-300 { font-weight: 300; }
+.w-200 { font-weight: 200; }
+input {
+  font-size: 0.875em !important;
+}
+select {
+  font-size: 0.875em !important;
+}

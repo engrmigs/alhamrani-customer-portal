@@ -1,0 +1,988 @@
+{
+  "languages": {
+    "Welcome Back!": {
+      "en": "Welcome Back!",
+      "ar": "مرحبًا بعودتك!"
+    },
+    "Need an account?": {
+      "en": "Need an account?",
+      "ar": "هل تحتاج إلى حساب؟"
+    },
+    "Register": {
+      "en": "Register",
+      "ar": "يسجل"
+    },
+    "Continue": {
+      "en": "Continue",
+      "ar": "يكمل"
+    },
+    "Password": {
+      "en": "Password",
+      "ar": "كلمة المرور"
+    },
+    "Forgot Password": {
+      "en": "Forgot Password",
+      "ar": "هل نسيت كلمة السر"
+    },
+    "Type in your password": {
+      "en": "Type in your password",
+      "ar": "اكتب كلمة المرور الخاصة بك"
+    },
+    "Mobile Number": {
+      "en": "Mobile Number",
+      "ar": "رقم الهاتف المحمول"
+    },
+    "Select your Product": {
+      "en": "Select your Product",
+      "ar": "حدد المنتج الخاص بك"
+    },
+    "Package": {
+      "en": "Package",
+      "ar": "طَرد"
+    },
+    "Add Ons": {
+      "en": "Add Ons",
+      "ar": "إضافات"
+    },
+    "Setup": {
+      "en": "Setup",
+      "ar": "يثبت"
+    },
+    "My Orders": {
+      "en": "My Orders",
+      "ar": "طلباتي"
+    },
+    "My Account": {
+      "en": "My Account",
+      "ar": "حسابي"
+    },
+    "Log Out": {
+      "en": "Log Out",
+      "ar": "تسجيل الخروج"
+    },
+    "Account Information": {
+      "en": "Account Information",
+      "ar": "معلومات الحساب"
+    },
+    "First Name": {
+      "en": "First Name",
+      "ar": "الاسم الأول"
+    },
+    "Last Name": {
+      "en": "Last Name",
+      "ar": "اسم العائلة"
+    },
+    "Email Address": {
+      "en": "Email Address",
+      "ar": "عنوان البريد الإلكتروني"
+    },
+    "Commercial Registration Number": {
+      "en": "Commercial Registration Number",
+      "ar": "رقم السجل التجاري"
+    },
+    "Get Details": {
+      "en": "Get Details",
+      "ar": "احصل على التفاصيل"
+    },
+    "Freelance ID": {
+      "en": "Freelance ID",
+      "ar": "معرف العمل الحر"
+    },
+    "Business Name (Arabic)": {
+      "en": "Business Name (Arabic)",
+      "ar": "الاسم التجاري (عربي)"
+    },
+    "Business Name (English)": {
+      "en": "Business Name (English)",
+      "ar": "اسم الشركة (باللغة الإنجليزية)"
+    },
+    "Industry": {
+      "en": "Industry",
+      "ar": "صناعة"
+    },
+    "IBAN": {
+      "en": "IBAN",
+      "ar": "IBAN"
+    },
+    "Contact Number": {
+      "en": "Contact Number",
+      "ar": "رقم الاتصال"
+    },
+    "National ID": {
+      "en": "National ID",
+      "ar": "الهوية الوطنية"
+    },
+    "Owner's Name": {
+      "en": "Owner's Name",
+      "ar": "اسم المالك"
+    },
+    "Shopping Cart": {
+      "en": "Shopping Cart",
+      "ar": "سلة التسوق"
+    },
+    "Your Cart is Empty.": {
+      "en": "Your Cart is Empty.",
+      "ar": "سلة التسوق الخاصة بك فارغة."
+    },
+    "Order Summary": {
+      "en": "Order Summary",
+      "ar": "ملخص الطلب"
+    },
+    "Order Discount": {
+      "en": "Order Discount",
+      "ar": "خصم الطلب"
+    },
+    "Discount": {
+      "en": "Discount",
+      "ar": "تخفيض"
+    },
+    "Subtotal": {
+      "en": "Subtotal",
+      "ar": "المجموع الفرعي"
+    },
+    "Shipping Charges": {
+      "en": "Shipping Charges",
+      "ar": "رسوم الشحن"
+    },
+    "VAT": {
+      "en": "VAT",
+      "ar": "VAT"
+    },
+    "Checkout": {
+      "en": "Checkout",
+      "ar": "الدفع"
+    },
+    "Total": {
+      "en": "Total",
+      "ar": "المجموع"
+    },
+    "Orders": {
+      "en": "Orders",
+      "ar": "طلبات"
+    },
+    "Order Number": {
+      "en": "Order Number",
+      "ar": "رقم الطلب"
+    },
+    "Date": {
+      "en": "Date",
+      "ar": "تاريخ"
+    },
+    "Total Amount": {
+      "en": "Total Amount",
+      "ar": "المبلغ الإجمالي"
+    },
+    "Status": {
+      "en": "Status",
+      "ar": "حالة"
+    },
+    "Actions": {
+      "en": "Actions",
+      "ar": "الإجراءات"
+    },
+    "View Order": {
+      "en": "View Order",
+      "ar": "عرض الطلب"
+    },
+    "Showing data": {
+      "en": "Showing data",
+      "ar": "عرض البيانات"
+    },
+    "to": {
+      "en": "to",
+      "ar": "ل"
+    },
+    "of": {
+      "en": "of",
+      "ar": "ل"
+    },
+    "Entries": {
+      "en": "Entries",
+      "ar": "إدخالات"
+    },
+    "Addresses": {
+      "en": "Addresses",
+      "ar": "العناوين"
+    },
+    "Country": {
+      "en": "Country",
+      "ar": "دولة"
+    },
+    "Province": {
+      "en": "Province",
+      "ar": "مقاطعة"
+    },
+    "City": {
+      "en": "City",
+      "ar": "مدينة"
+    },
+    "Street Number": {
+      "en": "Street Number",
+      "ar": "رقم الشارع"
+    },
+    "National Address": {
+      "en": "National Address",
+      "ar": "العنوان الوطني"
+    },
+    "Shipping Address": {
+      "en": "Shipping Address",
+      "ar": "عنوان الشحن"
+    },
+    "Billing Address": {
+      "en": "Billing Address",
+      "ar": "عنوان الفواتير"
+    },
+    "Shipping Address is same with Billing Address": {
+      "en": "Shipping Address is same with Billing Address",
+      "ar": "عنوان الشحن هو نفس عنوان الفاتورة"
+    },
+    "Requirements List": {
+      "en": "Requirements List",
+      "ar": "قائمة المتطلبات"
+    },
+    "CAL (Commercial Activity License - رخصة نشاط تجاري)": {
+      "en": "CAL (Commercial Activity License - رخصة نشاط تجاري)",
+      "ar": "CAL (Commercial Activity License - رخصة نشاط تجاري)"
+    },
+    "Commercial Registration": {
+      "en": "Commercial Registration",
+      "ar": "السجل التجاري"
+    },
+    "Picture of Business Signage": {
+      "en": "Picture of Business Signage",
+      "ar": "صورة لافتات تجارية"
+    },
+    "IBAN Certificate": {
+      "en": "IBAN Certificate",
+      "ar": "شهادة الآيبان"
+    },
+    "Owner's ID": {
+      "en": "Owner's ID",
+      "ar": "هوية المالك"
+    },
+    "Requirements Subtitle": {
+      "en": "Kindly upload the listed document requirements to verify your eligibility for partnership. Allowed file format are PDF, JPEG, PNG, DOCX. and maximum of 1.5 MB. The review process takes about 24 hours and will commence upon submission of the complete document. Please check the status per document requirement. Additionally, you will receive an email listing the requirements that have been disapproved.",
+      "ar": "يرجى تحميل متطلبات المستندات المذكورة للتحقق من أهليتك للشراكة. صيغ الملفات المسموح بها هي PDF، JPEG، PNG، وDOCX، وبحد أقصى 1.5 ميجابايت. تستغرق عملية المراجعة حوالي 24 ساعة، وتبدأ عند تقديم المستند كاملاً. يرجى التحقق من حالة كل متطلب. بالإضافة إلى ذلك، ستتلقى بريدًا إلكترونيًا يتضمن المتطلبات التي تم رفضها."
+    },
+    "Please enter your current password to change your password": {
+      "en": "Please enter your current password to change your password",
+      "ar": "الرجاء إدخال كلمة المرور الحالية لتغيير كلمة المرور الخاصة بك"
+    },
+    "Change Password": {
+      "en": "Change Password",
+      "ar": "تغيير كلمة المرور"
+    },
+    "Current Password": {
+      "en": "Current Password",
+      "ar": "كلمة المرور الحالية"
+    },
+    "New Password": {
+      "en": "New Password",
+      "ar": "كلمة المرور الجديدة"
+    },
+    "Confirm Password": {
+      "en": "Confirm Password",
+      "ar": "تأكيد كلمة المرور"
+    },
+    "Minimum of 8 characters": {
+      "en": "Minimum of 8 characters",
+      "ar": "الحد الأدنى 8 أحرف"
+    },
+    "One lowercase and One uppercase": {
+      "en": "One lowercase and One uppercase",
+      "ar": "حرف صغير واحد وحرف كبير واحد"
+    },
+    "One Number and One special character": {
+      "en": "One Number and One special character",
+      "ar": "رقم واحد وحرف خاص واحد"
+    },
+    "Cancel": {
+      "en": "Cancel",
+      "ar": "يلغي"
+    },
+    "Business Owner": {
+      "en": "Business Owner",
+      "ar": "مالك العمل"
+    },
+    "Industry Type": {
+      "en": "Industry Type",
+      "ar": "نوع الصناعة"
+    },
+    "My Items": {
+      "en": "My Items",
+      "ar": "العناصر الخاصة بي"
+    },
+    "Place Order": {
+      "en": "Place Order",
+      "ar": "وضع النظام"
+    },
+    "Next": {
+      "en": "Next",
+      "ar": "التالي"
+    },
+    "Previous": {
+      "en": "Previous",
+      "ar": "سابق"
+    },
+    "Store Address": {
+      "en": "Store Address",
+      "ar": "عنوان المتجر"
+    },
+    "Store": {
+      "en": "Store",
+      "ar": "محل"
+    },
+    "Store Name": {
+      "en": "Store Name",
+      "ar": "اسم المتجر"
+    },
+    "Delivery Options": {
+      "en": "Delivery Options",
+      "ar": "خيارات التسليم"
+    },
+    "For Delivery": {
+      "en": "For Delivery",
+      "ar": "للتسليم"
+    },
+    "For Pickup": {
+      "en": "For Pickup",
+      "ar": "للبيك اب"
+    },
+    "Shipping Information": {
+      "en": "Shipping Information",
+      "ar": "معلومات الشحن"
+    },
+    "Review and Pay": {
+      "en": "Review and Pay",
+      "ar": "المراجعة والدفع"
+    },
+    "Requirements": {
+      "en": "Requirements",
+      "ar": "متطلبات"
+    },
+    "Payment Method": {
+      "en": "Payment Method",
+      "ar": "طريقة الدفع"
+    },
+    "here": {
+      "en": "here",
+      "ar": "هنا"
+    },
+    "Checks": {
+      "en": "Checks",
+      "ar": "الشيكات"
+    },
+    "Debit or Credit Card": {
+      "en": "Debit or Credit Card",
+      "ar": "بطاقة الخصم أو الائتمان"
+    },
+    "Cash on Pickup": {
+      "en": "Cash on Pickup",
+      "ar": "نقدا عند الاستلام"
+    },
+    "Download": {
+      "en": "Download",
+      "ar": "تحميل"
+    },
+    "Print": {
+      "en": "Print",
+      "ar": "مطبعة"
+    },
+    "Pickup Address": {
+      "en": "Pickup Address",
+      "ar": "عنوان الاستلام"
+    },
+    "Delivery Information": {
+      "en": "Delivery Information",
+      "ar": "معلومات التسليم"
+    },
+    "Delivery Date": {
+      "en": "Delivery Date",
+      "ar": "تاريخ التسليم او الوصول"
+    },
+    "Delivery Address": {
+      "en": "Delivery Address",
+      "ar": "عنوان التسليم"
+    },
+    "Message": {
+      "en": "Message",
+      "ar": "رسالة"
+    },
+    "Ordered Item(s)": {
+      "en": "Ordered Item(s)",
+      "ar": "العناصر المطلوبة"
+    },
+    "Cash Payment": {
+      "en": "Cash Payment",
+      "ar": "الدفع النقدي"
+    },
+    "Order Details": {
+      "en": "Order Details",
+      "ar": "تفاصيل الطلب"
+    },
+    "Order ID is invalid.": {
+      "en": "Order ID is invalid.",
+      "ar": "معرف الطلب غير صالح."
+    },
+    "Created": {
+      "en": "Created",
+      "ar": "مخلوق"
+    },
+    "VERIFIED": {
+      "en": "VERIFIED",
+      "ar": "تم التحقق منه"
+    },
+    "Order Complete": {
+      "en": "Order Complete",
+      "ar": "اكتمل الطلب"
+    },
+    "Payment Received": {
+      "en": "Payment Received",
+      "ar": "تم استلام الدفع"
+    },
+    "Order Placed": {
+      "en": "Order Placed",
+      "ar": "تم تقديم الطلب"
+    },
+    "Ongoing KYC": {
+      "en": "Ongoing KYC",
+      "ar": "عملية معرفة العميل الجارية"
+    },
+    "Verified": {
+      "en": "Verified",
+      "ar": "تم التحقق منه"
+    },
+    "Upload Documents": {
+      "en": "Upload Documents",
+      "ar": "تحميل المستندات"
+    },
+    "Ongoing Validation": {
+      "en": "Ongoing Validation",
+      "ar": "التحقق المستمر"
+    },
+    "Processed": {
+      "en": "Processed",
+      "ar": "معالجتها"
+    },
+    "REVIEW PENDING": {
+      "en": "REVIEW PENDING",
+      "ar": "المراجعة معلقة"
+    },
+    "Order Completed": {
+      "en": "Order Completed",
+      "ar": "اكتمل الطلب"
+    },
+    "Delivered": {
+      "en": "Delivered",
+      "ar": "تم التوصيل"
+    },
+    "Processing": {
+      "en": "Processing",
+      "ar": "يعالج"
+    },
+    "Order Received": {
+      "en": "Order Received",
+      "ar": "تم استلام الطلب"
+    },
+    "Order Cancelled": {
+      "en": "Order Cancelled",
+      "ar": "تم إلغاء الطلب"
+    },
+    "Order Placed (Payment in Store)": {
+      "en": "Order Placed (Payment in Store)",
+      "ar": "تم تقديم الطلب (الدفع في المتجر)"
+    },
+    "Order Placed (Awaiting Payment)": {
+      "en": "Order Placed (Awaiting Payment)",
+      "ar": "تم تقديم الطلب (في انتظار الدفع)"
+    },
+    "Order Placed (Online Payment)": {
+      "en": "Order Placed (Online Payment)",
+      "ar": "تم تقديم الطلب (الدفع عبر الإنترنت)"
+    },
+    "Order Delivered (Confirm Receipt)": {
+      "en": "Order Delivered (Confirm Receipt)",
+      "ar": "تم تسليم الطلب (تأكيد الاستلام)"
+    },
+    "Order in Transit": {
+      "en": "Order in Transit",
+      "ar": "النظام في العبور"
+    },
+    "Order Shipped": {
+      "en": "Order Shipped",
+      "ar": "تم شحن الطلب"
+    },
+    "Order Delivered": {
+      "en": "Order Delivered",
+      "ar": "تم تسليم الطلب"
+    },
+    "Order Processing": {
+      "en": "Order Processing",
+      "ar": "معالجة الطلب"
+    },
+    "Order Placed (COD Payment)": {
+      "en": "Order Placed (COD Payment)",
+      "ar": "تم تقديم الطلب (الدفع عند الاستلام)"
+    },
+    "Order Cancelled by Seller": {
+      "en": "Order Cancelled by Seller",
+      "ar": "تم إلغاء الطلب من قبل البائع"
+    },
+    "Send Invoice via SMS": {
+      "en": "Send Invoice via SMS",
+      "ar": "إرسال الفاتورة عبر الرسائل القصيرة"
+    },
+    "Send Invoice via Email": {
+      "en": "Send Invoice via Email",
+      "ar": "إرسال الفاتورة عبر البريد الإلكتروني"
+    },
+    "Send": {
+      "en": "Send",
+      "ar": "يرسل"
+    },
+    "Select your package": {
+      "en": "Select your package",
+      "ar": "حدد الحزمة الخاصة بك"
+    },
+    "Success": {
+      "en": "Success",
+      "ar": "نجاح"
+    },
+    "(Optional)": {
+      "en": "(Optional)",
+      "ar": "(خياري)"
+    },
+    "Description": {
+      "en": "Description",
+      "ar": "وصف"
+    },
+    "Other Details": {
+      "en": "Other Details",
+      "ar": "تفاصيل أخرى"
+    },
+    "Variant": {
+      "en": "Variant",
+      "ar": "البديل"
+    },
+    "Proceed to Payment": {
+      "en": "Proceed to Payment",
+      "ar": "للدفع انتقل"
+    },
+    "Basic Information": {
+      "en": "Basic Information",
+      "ar": "المعلومات الأساسية"
+    },
+    "Specification": {
+      "en": "Specification",
+      "ar": "مواصفة"
+    },
+    "Inventory Type": {
+      "en": "Inventory Type",
+      "ar": "نوع المخزون"
+    },
+    "No. of Users": {
+      "en": "No. of Users",
+      "ar": "عدد المستخدمين"
+    },
+    "No. of Branches": {
+      "en": "No. of Branches",
+      "ar": "عدد الفروع"
+    },
+    "No. of Warehouses": {
+      "en": "No. of Warehouses",
+      "ar": "عدد المستودعات"
+    },
+    "Add Ons Inclusion": {
+      "en": "Add Ons Inclusion",
+      "ar": "إدراج الإضافات"
+    },
+    "Package Inclusions": {
+      "en": "Package Inclusions",
+      "ar": "ادراج الحزمة"
+    },
+    "Package Code": {
+      "en": "Package Code",
+      "ar": "رمز الحزمة"
+    },
+    "Options": {
+      "en": "Options",
+      "ar": "خيارات"
+    },
+    "Invoice was sent to email successfully!": {
+      "en": "Invoice was sent to email successfully!",
+      "ar": "تم إرسال الفاتورة إلى البريد الإلكتروني بنجاح!"
+    },
+    "Included Features": {
+      "en": "Included Features",
+      "ar": "الميزات المضمنة"
+    },
+    "You may select multiple Add Ons": {
+      "en": "You may select multiple Add Ons",
+      "ar": "يمكنك تحديد إضافات متعددة"
+    },
+    "No Add Ons available.": {
+      "en": "No Add Ons available.",
+      "ar": "لا توجد إضافات متاحة."
+    },
+    "Privacy Policy and Terms of Use.": {
+      "en": "Privacy Policy and Terms of Use.",
+      "ar": "سياسة الخصوصية وشروط الاستخدام."
+    },
+    "No document available": {
+      "en": "No document available",
+      "ar": "لا توجد وثيقة متاحة"
+    },
+    "Create an Account": {
+      "en": "Create an Account",
+      "ar": "إنشاء حساب"
+    },
+    "Please fill in the basic information": {
+      "en": "Please fill in the basic information",
+      "ar": "الرجاء ملء المعلومات الأساسية"
+    },
+    "Sign Up": {
+      "en": "Sign Up",
+      "ar": "اشتراك"
+    },
+    "Create Password": {
+      "en": "Create Password",
+      "ar": "إنشاء كلمة المرور"
+    },
+    "Business Type": {
+      "en": "Business Type",
+      "ar": "نوع العمل"
+    },
+    "Already have an account? Log in": {
+      "en": "Already have an account? Log in",
+      "ar": "هل لديك حساب بالفعل؟ تسجيل الدخول"
+    },
+    "Log In": {
+      "en": "Log In",
+      "ar": "تسجيل الدخول"
+    },
+    "Create a password for your account.": {
+      "en": "Create a password for your account.",
+      "ar": "إنشاء كلمة مرور لحسابك."
+    },
+    "Confirm New Password": {
+      "en": "Confirm New Password",
+      "ar": "تأكيد كلمة المرور الجديدة"
+    },
+    "Enter new password": {
+      "en": "Enter new password",
+      "ar": "أدخل كلمة المرور الجديدة"
+    },
+    "Retype new password": {
+      "en": "Retype new password",
+      "ar": "أعد كتابة كلمة المرور الجديدة"
+    },
+    "By ticking the box, you agree to our": {
+      "en": "By ticking the box, you agree to our",
+      "ar": "من خلال وضع علامة في المربع، فإنك توافق على شروطنا"
+    },
+    "Terms & Conditions  and Privacy Policy.": {
+      "en": "Terms & Conditions  and Privacy Policy.",
+      "ar": "الشروط والأحكام وسياسة الخصوصية."
+    },
+    "Resend OTP code in": {
+      "en": "Resend OTP code in",
+      "ar": "إعادة إرسال رمز OTP في"
+    },
+    "Enter OTP Code": {
+      "en": "Enter OTP Code",
+      "ar": "أدخل رمز OTP"
+    },
+    "The one time verification code was sent to your mobile number": {
+      "en": "The one time verification code was sent to your mobile number",
+      "ar": "تم إرسال رمز التحقق لمرة واحدة إلى رقم هاتفك المحمول"
+    },
+    "Didn't receive a verification code?": {
+      "en": "Didn't receive a verification code?",
+      "ar": "لم تتلق رمز التحقق؟"
+    },
+    "Resend OTP": {
+      "en": "Resend OTP",
+      "ar": "إعادة إرسال OTP"
+    },
+    "Verify": {
+      "en": "Verify",
+      "ar": "يؤكد"
+    },
+    "What's your business type?": {
+      "en": "What's your business type?",
+      "ar": "ما هو نوع عملك؟"
+    },
+    "This helps us guide your experience": {
+      "en": "This helps us guide your experience",
+      "ar": "يساعدنا هذا في توجيه تجربتك"
+    },
+    "Business (Unified Number)": {
+      "en": "Business (Unified Number)",
+      "ar": "الأعمال (الرقم الموحد)"
+    },
+    "Freelance (Freelancer license)": {
+      "en": "Freelance (Freelancer license)",
+      "ar": "مستقل (رخصة عمل مستقل)"
+    },
+    "What's your industry type?": {
+      "en": "What's your industry type?",
+      "ar": "ما هو نوع صناعتك؟"
+    },
+    "Select your industry type": {
+      "en": "Select your industry type",
+      "ar": "اختر نوع الصناعة الخاصة بك"
+    },
+    "What's your commercial registration number?": {
+      "en": "What's your commercial registration number?",
+      "ar": "ما هو رقم السجل التجاري الخاص بك؟"
+    },
+    "Partnership Contract": {
+      "en": "Partnership Contract",
+      "ar": "عقد الشراكة"
+    },
+    "Contract": {
+      "en": "Contract",
+      "ar": "عقد"
+    },
+    "Document Preview": {
+      "en": "Document Preview",
+      "ar": "معاينة الوثيقة"
+    },
+    "Signature": {
+      "en": "Signature",
+      "ar": "إمضاء"
+    },
+    "Draw Signature": {
+      "en": "Draw Signature",
+      "ar": "رسم التوقيع"
+    },
+    "Apply": {
+      "en": "Apply",
+      "ar": "يتقدم"
+    },
+    "Size:": {
+      "en": "Size:",
+      "ar": "مقاس:"
+    },
+    "None": {
+      "en": "None",
+      "ar": "لا أحد"
+    },
+    "No packages available.": {
+      "en": "No packages available.",
+      "ar": "لا توجد حزم متاحة."
+    },
+    "See Options": {
+      "en": "See Options",
+      "ar": "انظر الخيارات"
+    },
+    "Contract Start": {
+      "en": "Contract Start",
+      "ar": "بداية العقد"
+    },
+    "Contract End": {
+      "en": "Contract End",
+      "ar": "بداية العقد"
+    },
+    "Order Reference": {
+      "en": "Order Reference",
+      "ar": "مرجع الطلب"
+    },
+    "Contract Period": {
+      "en": "Contract Period",
+      "ar": "مدة العقد"
+    },
+    "Item": {
+      "en": "Item",
+      "ar": "غرض"
+    },
+    "Remarks": {
+      "en": "Remarks",
+      "ar": "ملاحظات"
+    },
+    "Upload Signature": {
+      "en": "Upload Signature",
+      "ar": "تحميل التوقيع"
+    },
+    "Please wait while attaching your signature.": {
+      "en": "Please wait while attaching your signature.",
+      "ar": "يرجى الانتظار أثناء إرفاق توقيعك."
+    },
+    "Date Signed:": {
+      "en": "Date Signed:",
+      "ar": "تاريخ التوقيع:"
+    },
+    "Size limit: 1.5 mb": {
+      "en": "Size limit: 1.5 mb",
+      "ar": "الحد الأقصى للحجم: 1.5 ميجابايت"
+    },
+    "Require Fulfillment": {
+      "en": "Require Fulfillment",
+      "ar": "تتطلب الوفاء"
+    },
+    "No requirements data.": {
+      "en": "No requirements data.",
+      "ar": "لا توجد بيانات المتطلبات."
+    },
+    "Customer Signature": {
+      "en": "Customer Signature",
+      "ar": "توقيع العميل"
+    },
+    "Signature will be placed here": {
+      "en": "Signature will be placed here",
+      "ar": "سيتم وضع التوقيع هنا"
+    },
+    "Approver Signature": {
+      "en": "Approver Signature",
+      "ar": "توقيع المُوافق"
+    },
+    "Signatories": {
+      "en": "Signatories",
+      "ar": "الموقعون"
+    },
+    "Contract Notes": {
+      "en": "Contract Notes",
+      "ar": "ملاحظات العقد"
+    },
+    "Terms and Conditions": {
+      "en": "Terms and Conditions",
+      "ar": "الشروط والأحكام"
+    },
+    "Fulfillment": {
+      "en": "Fulfillment",
+      "ar": "الوفاء"
+    },
+    "Fees (Price)": {
+      "en": "Fees (Price)",
+      "ar": "الرسوم (السعر)"
+    },
+    "Contract Details": {
+      "en": "Contract Details",
+      "ar": "تفاصيل العقد"
+    },
+    "Merchant Name": {
+      "en": "Merchant Name",
+      "ar": "اسم التاجر"
+    },
+    "Merchant Information": {
+      "en": "Merchant Information",
+      "ar": "معلومات التاجر"
+    },
+    "Contract Signing": {
+      "en": "Contract Signing",
+      "ar": "توقيع العقد"
+    },
+    "Customer Contract": {
+      "en": "Customer Contract",
+      "ar": "عقد العميل"
+    },
+    "Add to Cart": {
+      "en": "Add to Cart",
+      "ar": "أضف إلى السلة"
+    },
+    "Create New Password": {
+      "en": "Create New Password",
+      "ar": "إنشاء كلمة مرور جديدة"
+    },
+    "Enter your account password. You can also update this later.": {
+      "en": "Enter your account password. You can also update this later.",
+      "ar": "أدخل كلمة مرور حسابك. يمكنك أيضًا تحديثها لاحقًا."
+    },
+    "Re-enter Mobile Number": {
+      "en": "Re-enter Mobile Number",
+      "ar": "أعد إدخال رقم الهاتف المحمول"
+    },
+    "New help with your account?": {
+      "en": "New help with your account?",
+      "ar": "مساعدة جديدة مع حسابك؟"
+    },
+    "Fulfilled": {
+      "en": "Fulfilled",
+      "ar": "تم الوفاء بها"
+    },
+    "View Your Order": {
+      "en": "View Your Order",
+      "ar": "عرض طلبك"
+    },
+    "For Delivery/Pick Up": {
+      "en": "For Delivery/Pick Up",
+      "ar": "للتوصيل/الاستلام"
+    },
+    "CR Number": {
+      "en": "CR Number",
+      "ar": "رقم السجل التجاري"
+    },
+    "Business Permit": {
+      "en": "Business Permit",
+      "ar": "تصريح عمل"
+    },
+    "Order ID": {
+      "en": "Order ID",
+      "ar": "معرف الطلب"
+    },
+    "Browse for files": {
+      "en": "Browse for files",
+      "ar": "تصفح الملفات"
+    },
+    "Drop your .jpg or .png files here": {
+      "en": "Drop your .jpg or .png files here",
+      "ar": "قم بإسقاط ملفاتك .jpg أو .png هنا"
+    },
+    "Order Created Successfully": {
+      "en": "Order Created Successfully",
+      "ar": "تم إنشاء الطلب بنجاح"
+    },
+    "You can keep track of the order and the transaction details in order summary page": {
+      "en": "You can keep track of the order and the transaction details in order summary page",
+      "ar": "يمكنك متابعة الطلب وتفاصيل المعاملة في صفحة ملخص الطلب"
+    },
+    "Enter the mobile number associated with your account and we will send you the 6 digits OTP code": {
+      "en": "Enter the mobile number associated with your account and we will send you the 6 digits OTP code",
+      "ar": "أدخل رقم الهاتف المحمول المرتبط بحسابك وسنرسل لك رمز OTP المكون من 6 أرقام"
+    },
+    "Select Sort": {
+      "en": "Select Sort",
+      "ar": "حدد فرز"
+    },
+    "Sort By": {
+      "en": "Sort By",
+      "ar": "فرز حسب"
+    },
+    "Select Product Categories": {
+      "en": "Select Product Categories",
+      "ar": "حدد فئات المنتجات"
+    },
+    "Product Categories": {
+      "en": "Product Categories",
+      "ar": "فئات المنتجات"
+    },
+    "Filter": {
+      "en": "Filter",
+      "ar": "فلتر"
+    },
+    "Filter & Sort": {
+      "en": "Filter & Sort",
+      "ar": "تصفية وفرز"
+    },
+    "Discount Code": {
+      "en": "Discount Code",
+      "ar": "رمز الخصم"
+    },
+    "Discount Name": {
+      "en": "Discount Name",
+      "ar": "اسم الخصم"
+    },
+    "Starts with 4 letters and 4 numbers": {
+      "en": "Starts with 4 letters and 4 numbers",
+      "ar": "يبدأ بـ 4 أحرف و 4 أرقام"
+    },
+    "Short Address": {
+      "en": "Short Address",
+      "ar": "عنوان قصير"
+    },
+    "Input Discount Code": {
+      "en": "Input Discount Code",
+      "ar": "إدخال رمز الخصم"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "/": {
+    "title": "Alhamrani - Home",
+    "default": {
+      "title": "Alhamrani - Home",
+      "description": "Alhamrani - Home"
+    },
+    "facebookexternalhit": {
+      "og:url": "",
+      "og:title": "Alhamrani - Home",
+      "og:description": "Alhamrani - Home",
+      "og:image": ""
+    },
+    "twitterbot": {
+      "twitter:url": "",
+      "twitter:title": "Alhamrani - Home",
+      "twitter:description": "Alhamrani - Home",
+      "twitter:image": ""
+    }
+  }
+}

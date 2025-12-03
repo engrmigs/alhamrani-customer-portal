@@ -1,0 +1,11 @@
+{
+  "active-call-csas": "https://gateway.ateon.tech",
+  "active-call-pdcs": "https://gateway.ateon.tech",
+  "active-call-acms": "https://gateway.ateon.tech",
+  "active-call-blgs": "https://stg-blgs.vessell.com.ph",
+  "active-call-mdms": "https://stg-mdms.vessell.com.ph",
+  "active-call-orfs": "https://gateway.ateon.tech",
+  "active-call-rfnd": "https://main.au.yondu.tech",
+  "active-call-clms": "https://gateway.ateon.tech",
+  "active-call-product": "https://stg-pdcs.vessell.com.ph/api/products/get-product"
+}
